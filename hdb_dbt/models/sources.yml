@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: hdb_raw_staging
+    database: indigo-pod-497503-i6
+    schema: hdb_raw_staging
+    tables:
+      - name: raw_enriched_transactions
